@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ProgressionData" format=3 uid="uid://br05s6rl438v5"]
+
+[ext_resource type="Script" uid="uid://bcous4y7ltojd" path="res://data/ProgressionData.gd" id="1_fv6nl"]
+
+[resource]
+script = ExtResource("1_fv6nl")
+levels = {
+"level_01": "level_02",
+"level_02": "level_03",
+"level_03": null
+}
+metadata/_custom_type_script = "uid://bcous4y7ltojd"
